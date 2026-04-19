@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+
+@theme {
+	/* --font-sans: 'Inter', sans-serif; */
+	/* --font-cute: 'Inter', sans-serif; */
+	/* --font-serious: 'Inter', sans-serif; */
+	/* --font-handwritten: 'Inter', sans-serif; */
+}
+
+@plugin 'daisyui' {
+	logs: false;
+	themes: default;
+}
+
+@plugin 'daisyui/theme' {
+	name: 'default';
+	default: true;
+	prefersdark: true;
+	color-scheme: 'dark';
+
+	--color-base-100: #f7f9fc;
+	--color-base-200: #eef2f8;
+	--color-base-300: #e1e7f1;
+	--color-base-content: #3b4256;
+
+	--color-primary: #7c3aed;
+	--color-primary-content: #f4f1ff;
+
+	--color-secondary: #3b82f6;
+	--color-secondary-content: #f2f7ff;
+
+	--color-accent: #f97316;
+	--color-accent-content: #1a0b03;
+
+	--color-neutral: #1f2333;
+	--color-neutral-content: #e5e7ef;
+
+	--color-info: #38bdf8;
+	--color-info-content: #0b1e2b;
+
+	--color-success: #22c55e;
+	--color-success-content: #0b2418;
+
+	--color-warning: #facc15;
+	--color-warning-content: #2a2106;
+
+	--color-error: #ef4444;
+	--color-error-content: #2a0b0b;
+
+	--radius-selector: 0.25rem;
+	--radius-field: 0.25rem;
+	--radius-box: 0.25rem;
+
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+
+	--border: 1px;
+	--depth: 0;
+	--noise: 0;
+}
+
+iconify-icon {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+}
